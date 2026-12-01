@@ -68,6 +68,14 @@ The code in Step 2 used `Vector3.forward`, which always points forward in world 
 
 Today in class, I chose the 2D platformer for my final project and created a bubble diagram to plan the relationships between different GameObjects and Components. I opened the project in Unity, explored the provided assets, and started designing an indoor environment. I created a Grid, set up Tilemaps for the background, platforms, and decorations, and learned how to use the Tile Palette to paint walls. I also encountered some problems with sprite sizes and slicing, so I experimented with different settings to understand how Tilemaps work. My next step is to finish the room design and implement player movement and jumping.
 
+## W10
+
+- I read the Milestone 2 rubric and made a list of the features I still need to add to my 2D cat game.
+- I updated my plan for item rarity. I want common, uncommon, and rare items to have different point values, with the UI showing how many of each type the player kicks.
+- I worked on my level by arranging the platforms and kickable items in the pink room.
+- I checked how the cat moves, jumps, and kicks so I know what to work on next.
+
+
 ## Open-Source Assets
 ### W1
 - Animals: https://assetstore.unity.com/packages/3d/characters/animals/animals-free-animated-low-poly-3d-models-260727 
